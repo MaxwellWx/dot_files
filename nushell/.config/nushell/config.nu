@@ -10,13 +10,13 @@ $env.config.shell_integration.osc133 = false
 
 $env.config.show_banner = false
 
-$env.APPTAINER_CACHEDIR = '/home/xuanwu/.apptainer/cache/'
+$env.APPTAINER_CACHEDIR = '~/.cache/apptainer'
 
 mkdir ($env.HOME | path join "temp")
 
-$env.SINGULARITY_TMPDIR = '/home/xuanwu/temp'
+$env.SINGULARITY_TMPDIR = '~/temp'
 
-$env.APPTAINER_TMPDIR = '/home/xuanwu/temp'
+$env.APPTAINER_TMPDIR = '~/temp'
 
 $env.TOPIARY_CONFIG_FILE = ($env.HOME | path join .config topiary languages.ncl)
 
