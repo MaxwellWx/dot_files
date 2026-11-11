@@ -5,7 +5,7 @@
 
 # Prompt colors and layout are configured in theme.nu.
 
-$env.PATH = ($env.PATH | prepend '/home/xuanwu/.local/bin')
-$env.PATH = ($env.PATH | prepend '/home/xuanwu/scripts/singularity_def_fmt')
+$env.PATH = ($env.PATH | prepend ($env.HOME | path join .local bin))
+$env.PATH = ($env.PATH | prepend ($env.HOME | path join scripts apptainer_def_fmt))
 $env.PATH = ($env.PATH | prepend ($".venv/bin" | path expand))
 $env.PATH = ($env.PATH | append '/usr/bin/vendor_perl' | uniq)

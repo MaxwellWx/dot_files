@@ -69,7 +69,7 @@ return {
         latexindent = {
           command = '/usr/bin/latexindent',
         },
-        def_fmt = { command = 'singularity_def_fmt', args = {} },
+        def_fmt = { command = 'apptainer_def_fmt', args = {} },
       },
     },
   },
