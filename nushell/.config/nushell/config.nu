@@ -34,15 +34,15 @@ def local2cluster [] {
 
   print "sync to HF cluster"
 
-  rsync -arvm --delete --include="*/" --include=".keep" --exclude="log_dir/*" --include="*.py" --include="*.sh" --exclude="*" ~/cluster/ hfcluster:usr/
+  rsync -arvm --delete --include="*/" --include=".keep" --exclude="log_dir/*" --include="*.py" --include="*.sh" --include="*.txt" --exclude="*" ~/cluster/ hfcluster:usr/
 
   print "sync to WZ cluster"
 
-  rsync -arvm --delete --include="*/" --include=".keep" --exclude="log_dir/*" --include="*.py" --include="*.sh" --exclude="*" ~/cluster/ wzcluster:usr/
+  rsync -arvm --delete --include="*/" --include=".keep" --exclude="log_dir/*" --include="*.py" --include="*.sh" --include="*.txt" --exclude="*" ~/cluster/ wzcluster:usr/
 
   print "sync to TY cluster"
 
-  rsync -arvm --delete --include="*/" --include=".keep" --exclude="log_dir/*" --include="*.py" --include="*.sh" --exclude="*" ~/cluster/ tycluster:usr/
+  rsync -arvm --delete --include="*/" --include=".keep" --exclude="log_dir/*" --include="*.py" --include="*.sh" --include="*.txt" --exclude="*" ~/cluster/ tycluster:usr/
 }
 
 alias sync_file = nu ~/scripts/sync_file/sync_files.nu
